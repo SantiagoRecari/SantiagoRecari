@@ -46,7 +46,7 @@ Plataforma fullstack completa para gestión de cines y reserva de entradas.
 
 ## 💬 Contacto
 - 📧 Email: santi.recari.sr@gmail.com
-- 💼 LinkedIn: [Santiago Recari](https://www.linkedin.com/in/santiago-recari/)
+- 💼 LinkedIn: [Santiago Recari](https://www.linkedin.com/in/santi-recari-3a0108428/)
 
 ---
 
