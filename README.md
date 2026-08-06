@@ -1,16 +1,53 @@
-## Hi there 👋
+# ¡Hola! Soy Santiago Recari 👋
 
-<!--
-**SantiagoRecari/SantiagoRecari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Fullstack junior especializado en **React**, **Node.js** y **TypeScript**.
 
-Here are some ideas to get you started:
+## 🎓 Sobre mí
+- 📍 Técnico Universitario en Programación - Universidad Tecnológica Nacional (UTN)
+- 💼 Buscando mi primera oportunidad profesional
+- 🌐 Disponible para trabajo **remoto**
+- 🎯 Enfocado en desarrollo fullstack con tecnologías modernas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+**Frontend:**
+- React 19 | TypeScript | HTML5 | CSS3
+- Bootstrap 5 | Vite | Framer Motion
+
+**Backend:**
+- Node.js | Express.js | TypeScript
+- PostgreSQL | Sequelize ORM
+
+**Herramientas:**
+- Git | GitHub | REST APIs
+- JWT | MercadoPago | Jest | Testing
+
+## 🎯 Proyectos Destacados
+
+### Cinema Booking & Management System
+Plataforma fullstack completa para gestión de cines y reserva de entradas.
+
+**Features:**
+- ✅ Interfaz interactiva de selección de asientos en tiempo real
+- ✅ Sistema de autenticación con JWT
+- ✅ Integración de pagos con MercadoPago
+- ✅ Panel administrativo (CRUD completo)
+- ✅ Testing comprehensive (Jest, Vitest, React Testing Library)
+
+**Tech:** React 19 | TypeScript | Node.js | Express | PostgreSQL | Sequelize
+
+📁 [Ver repositorio](https://github.com/FrancoJulianRossi/Trabajo-Final-Integrador)
+
+---
+
+## 📚 Formación Continua
+- ✅ Introducción a IA y Prompt Engineering - EducaciónIT (2024)
+- ✅ Desarrollo Web - Coderhouse (2024)
+
+## 💬 Contacto
+- 📧 Email: santi.recari.sr@gmail.com
+- 💼 LinkedIn: [Santiago Recari](https://www.linkedin.com/in/santiago-recari/)
+
+---
+
+*Estoy siempre aprendiendo y abierto a nuevas oportunidades. ¡Conectemos!*
